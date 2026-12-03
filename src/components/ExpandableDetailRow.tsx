@@ -22,51 +22,51 @@ const ExpandableDetailRow: React.FC<ExpandableDetailRowProps> = ({
   isActive = false,
 }) => {
   return (
-    <button
-      type="button"
-      onClick={onToggle}
-      aria-expanded={isOpen}
-      className="block w-full text-left py-3.5 group border-b border-[var(--color-border)] last:border-0 transition-colors duration-200"
-    >
-      <div className="flex gap-2.5">
-        <span
-          className="w-2 shrink-0 flex justify-center pt-1.5"
-          aria-hidden
-        >
-          {isActive ? (
-            <span className="w-2 h-2 rounded-full bg-[var(--color-accent)]" />
-          ) : null}
+    <div className="py-2.5 border-b border-b-[#808080] border-t border-t-white first:border-t-0 last:border-b-0">
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={isOpen}
+        className="w-full text-left flex items-start gap-2.5 group cursor-pointer"
+      >
+        {/* Retro [+] / [-] Toggle Indicator */}
+        <span className="win-btn shrink-0 mt-0.5 select-none font-mono">
+          {isOpen ? "−" : "+"}
         </span>
+
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-sans leading-snug">
-            <span className="font-medium group-hover:text-[var(--color-accent)] transition-colors duration-200">
+          <div className="flex flex-wrap items-baseline gap-x-2">
+            <span className="font-bold text-black dark:text-[#33ff33] group-hover:underline font-serif text-[15px]">
               {title}
             </span>
-            <span className="text-[var(--color-muted)]"> · {company}</span>
-          </p>
-          <p className="text-xs font-mono text-[var(--color-muted)] mt-1.5 leading-relaxed break-words">
-            {period}
-          </p>
+            <span className="text-xs text-[#555555] dark:text-[#00aa00] font-sans">
+              @ <b>{company}</b>
+            </span>
+            {isActive && (
+              <span className="px-1 text-[10px] font-mono bg-[#000080] text-white dark:bg-[#005500]">
+                ACTIVE
+              </span>
+            )}
+          </div>
+          <div className="text-xs font-mono text-[#666666] dark:text-[#00aa00] mt-0.5">
+            [{period}]
+          </div>
         </div>
-      </div>
+      </button>
 
-      <div
-        className={`overflow-hidden transition-all duration-300 ease-out ${
-          isOpen ? "max-h-[2000px] opacity-100 mt-3" : "max-h-0 opacity-0"
-        }`}
-      >
-        <ul className="space-y-1.5 pb-0.5 pl-[18px]">
-          {achievements.map((a, i) => (
-            <li
-              key={i}
-              className="text-[13px] text-[var(--color-muted)] leading-relaxed pl-3 relative before:content-[''] before:absolute before:left-0 before:top-[9px] before:w-1 before:h-px before:bg-[var(--color-border)]"
-            >
-              {a}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </button>
+      {isOpen && (
+        <div className="mt-2.5 ml-6 p-2.5 retro-inset bg-white dark:bg-black text-xs font-serif leading-relaxed">
+          <ul className="space-y-1.5 list-none pl-1">
+            {achievements.map((a, i) => (
+              <li key={i} className="flex items-start gap-2 text-black dark:text-[#33ff33]">
+                <span className="text-[#000080] dark:text-[#00aa00] select-none font-bold">▪</span>
+                <span>{a}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
   );
 };
 

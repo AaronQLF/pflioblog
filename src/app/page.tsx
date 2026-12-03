@@ -15,73 +15,94 @@ export default function Home() {
   const profileSrc = `${basePath}/images/profile.png`;
 
   return (
-    <main className="min-h-screen pt-20 pb-20">
+    <main className="min-h-screen pb-16">
       <Header />
 
       <FadeIn>
-        <section className="container mt-8 sm:mt-12 mb-16 sm:mb-20 relative">
-          {/* Floating Retro Kaomojis */}
-          <div className="hidden lg:block absolute -top-4 -left-8 kaomoji-tag -rotate-6 z-10">
-            ^ ω ^
+        <section className="container mt-6 sm:mt-8 mb-10 relative">
+          {/* Floating Retro Kaomojis / Sticky notes */}
+          <div className="hidden lg:block absolute -top-3 -left-6 kaomoji-tag z-10 select-none">
+            [ ^ ω ^ ]
           </div>
-          <div className="hidden lg:block absolute top-12 -right-6 kaomoji-tag rotate-6 z-10">
-            {'{ ^-^ }'}
+          <div className="hidden lg:block absolute top-10 -right-6 kaomoji-tag z-10 select-none">
+            [ &#123; ^-^ &#125; ]
           </div>
-          <div className="hidden lg:block absolute -bottom-6 left-12 kaomoji-tag -rotate-3 z-10">
-            ¯\_(ツ)_/¯
+          <div className="hidden lg:block absolute -bottom-4 left-10 kaomoji-tag z-10 select-none">
+            [ ¯\_(ツ)_/¯ ]
           </div>
 
-          <MacWindowCard title="haroun_bio.mov" actionText="live · montreal">
-            <div className="flex flex-col md:flex-row md:items-center gap-8 md:gap-10">
-              <figure className="shrink-0 mx-auto md:mx-0 w-full max-w-[200px] md:max-w-[220px]">
-                <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-[var(--color-border)]/30 ring-1 ring-[var(--color-border)] shadow-md">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- basePath-prefixed URL for static export on GitHub Pages */}
+          <MacWindowCard title="C:\HAROUN\BIO.TXT" actionText="PORT: 8080 · MONTREAL">
+            <div className="flex flex-col md:flex-row md:items-start gap-6 md:gap-8">
+              {/* Retro Scanned Photograph Frame */}
+              <figure className="shrink-0 mx-auto md:mx-0 w-full max-w-[180px] md:max-w-[200px]">
+                <div className="retro-inset p-1 bg-white dark:bg-black shadow-[2px_2px_0px_rgba(0,0,0,0.5)]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={profileSrc}
                     alt="Haroun Guessous"
-                    className="absolute inset-0 h-full w-full object-cover object-center"
+                    className="w-full aspect-[4/5] object-cover object-center grayscale-30 contrast-110"
                     width={480}
                     height={600}
                     fetchPriority="high"
                   />
+                  <figcaption className="text-center font-mono text-[11px] font-bold text-black dark:text-[#33ff33] pt-1">
+                    Fig. 1.0: Haroun Guessous
+                  </figcaption>
                 </div>
               </figure>
 
-              <div className="min-w-0 flex-1 space-y-5">
-                <div className="space-y-2">
-                  <h1 className="text-3xl sm:text-5xl font-serif italic font-normal leading-tight text-[var(--color-fg)]">
-                    Hi, I&apos;m Haroun Guessous.
-                  </h1>
+              <div className="min-w-0 flex-1 space-y-4">
+                {/* Under Construction / Status Banner */}
+                <div className="flex flex-wrap items-center gap-2">
+                  <div className="retro-outset bg-yellow-200 text-black text-xs font-mono font-bold px-2 py-0.5 border border-yellow-600 inline-flex items-center gap-1">
+                    <span>⚠️</span>
+                    <span>UNDER CONSTRUCTION</span>
+                  </div>
+                  <div className="retro-inset bg-black text-[#00ff00] text-xs font-mono px-2 py-0.5 inline-flex items-center gap-1.5">
+                    <span className="w-2 h-2 bg-[#00ff00] inline-block animate-pulse"></span>
+                    <span>SYSTEM ONLINE</span>
+                  </div>
                 </div>
 
-                <p className="text-[15px] sm:text-base leading-relaxed text-[var(--color-muted)] max-w-2xl border-t border-[var(--color-border)] pt-4">
-                  Engineer, ML researcher, and amateur runner. Co-founded{' '}
-                  <span className="font-semibold text-[var(--color-fg)]">Divitae Eventure</span>
-                  , a systematic quantitative trading fund where 15% of annual profits go directly to leukemia research.
-                </p>
+                <div>
+                  <h1 className="text-2xl sm:text-4xl font-serif font-bold leading-tight text-black dark:text-[#33ff33]">
+                    Hi, I&apos;m Haroun Guessous.
+                  </h1>
+                  <p className="text-xs font-mono text-[#555555] dark:text-[#00aa00] mt-0.5">
+                    [ML Researcher / Computer Scientist / Montreal, QC]
+                  </p>
+                </div>
 
-                <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-[var(--color-muted)] pt-1">
+                <div className="text-[15px] sm:text-base leading-relaxed text-black dark:text-[#33ff33] font-serif border-t border-t-[#808080] border-b border-b-white pt-3 pb-3">
+                  <p>
+                    Engineer, ML researcher, and amateur runner. Co-founded{' '}
+                    <b>Divitae Eventure</b>, a systematic quantitative trading fund where 15% of annual profits go directly to leukemia research.
+                  </p>
+                </div>
+
+                {/* Retro Push Button Links */}
+                <div className="flex flex-wrap items-center gap-2 pt-1 font-mono text-xs">
                   <a
                     href="mailto:haroun.guessous@mail.mcgill.ca"
-                    className="gloss-pill hover:text-[var(--color-accent)]"
+                    className="retro-btn"
                   >
-                    ✉ email me
+                    <span>✉</span> Send Electronic Mail
                   </a>
                   <a
                     href="https://github.com/AaronQLF"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="gloss-pill hover:text-[var(--color-accent)]"
+                    className="retro-btn"
                   >
-                    💻 github
+                    <span>💻</span> GitHub Repository
                   </a>
                   <a
                     href="https://www.goodreads.com/user/show/150192618-haroun-guessous"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="gloss-pill hover:text-[var(--color-accent)]"
+                    className="retro-btn"
                   >
-                    📚 goodreads
+                    <span>📚</span> Goodreads Profile
                   </a>
                 </div>
               </div>
@@ -90,9 +111,9 @@ export default function Home() {
         </section>
       </FadeIn>
 
-      <div className="container space-y-16 sm:space-y-20">
+      <div className="container space-y-10 sm:space-y-12">
         <FadeIn>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <section id="experience">
               <ExperienceCard />
             </section>

@@ -19,31 +19,52 @@ const MacWindowCard: React.FC<MacWindowCardProps> = ({
 }) => {
   return (
     <div className={`mac-window ${className}`}>
+      {/* Retro Titlebar */}
       <div className={`mac-titlebar ${headerClassName}`}>
-        <div className="flex items-center gap-2">
-          <div className="win-dots">
-            <span className="win-dot win-dot-close" title="Close" />
-            <span className="win-dot win-dot-min" title="Minimize" />
-            <span className="win-dot win-dot-zoom" title="Zoom" />
-          </div>
+        <div className="flex items-center gap-2 min-w-0">
+          <span className="text-white text-xs select-none">🗔</span>
+          <span className="font-sans text-xs font-bold text-white tracking-wide truncate max-w-[220px] sm:max-w-[360px] drop-shadow-xs">
+            {title}
+          </span>
         </div>
 
-        <div className="font-mono text-xs tracking-tight text-[var(--color-muted)] font-medium truncate max-w-[200px] sm:max-w-[320px] text-center">
-          {title}
-        </div>
-
-        <div className="flex items-center gap-2">
-          {actionText ? (
-            <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-[var(--color-border)] text-[var(--color-muted)] bg-[var(--color-surface)]/60">
+        <div className="flex items-center gap-2 shrink-0">
+          {actionText && (
+            <span className="text-[10px] font-mono px-1.5 py-0.5 border border-t-[#808080] border-l-[#808080] border-r-white border-b-white text-white/90 bg-black/20 hidden sm:inline-block">
               {actionText}
             </span>
-          ) : (
-            <div className="w-12" />
           )}
+          <div className="win-dots">
+            <button
+              type="button"
+              className="win-btn"
+              title="Minimize"
+              aria-label="Minimize window"
+            >
+              _
+            </button>
+            <button
+              type="button"
+              className="win-btn"
+              title="Maximize"
+              aria-label="Maximize window"
+            >
+              □
+            </button>
+            <button
+              type="button"
+              className="win-btn font-bold"
+              title="Close"
+              aria-label="Close window"
+            >
+              ✕
+            </button>
+          </div>
         </div>
       </div>
 
-      <div className="p-5 sm:p-6 md:p-7">
+      {/* Retro Content Container */}
+      <div className="p-4 sm:p-5 md:p-6 bg-[var(--color-surface)] border border-t-[#ffffff] border-l-[#ffffff] border-r-[#808080] border-b-[#808080]">
         {children}
       </div>
     </div>
