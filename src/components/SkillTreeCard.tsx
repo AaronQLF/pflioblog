@@ -68,7 +68,7 @@ const NODES: RadialNode[] = [
     ring: "center",
     angleDeg: 0,
     radius: 0,
-    context: "ML Researcher · Quant · CTO",
+    context: "ML Researcher · Quant · Co-Founder",
     summary:
       "Breadth across machine learning research, quantitative mathematics, and production software systems — connecting theory directly to deployed infrastructure.",
   },
@@ -94,7 +94,7 @@ const NODES: RadialNode[] = [
     parentId: "core",
     angleDeg: 30,
     radius: R_DOMAIN,
-    context: "CDPQ · Divitae Eventure",
+    context: "CDPQ · Divitae eVentures",
     summary:
       "Systematic alpha research, convex portfolio optimization, fixed-income risk modeling, and high-dimensional probability & geometry.",
   },
@@ -106,7 +106,7 @@ const NODES: RadialNode[] = [
     parentId: "core",
     angleDeg: 150,
     radius: R_DOMAIN,
-    context: "Brikli CTO · Slalom FDE",
+    context: "Slalom FDE · Divitae eVentures",
     summary:
       "End-to-end engineering from low-latency LLM serving and enterprise data pipelines to interactive web apps and core platform architecture.",
   },
@@ -197,7 +197,7 @@ const NODES: RadialNode[] = [
     parentId: "dom_sys",
     angleDeg: 110,
     radius: R_SUBSKILL,
-    context: "Brikli · personalGit",
+    context: "personalGit · Portfolio",
     summary:
       "Modern TypeScript applications, infinite-canvas tooling, interactive 3D WebGL scenes, and local-first desktop/web platforms.",
   },
@@ -221,7 +221,7 @@ const NODES: RadialNode[] = [
     parentId: "dom_sys",
     angleDeg: 190,
     radius: R_SUBSKILL,
-    context: "Slalom FDE · Brikli",
+    context: "Slalom FDE",
     summary:
       "Low-latency LLM serving (PagedAttention, P/D disaggregation), citation-verified enterprise RAG, and production agentic workflows.",
   },
@@ -425,7 +425,7 @@ const NODES: RadialNode[] = [
     parentId: "sub_cloud",
     angleDeg: 160,
     radius: R_TECH,
-    context: "Slalom · Brikli",
+    context: "Slalom · Divitae",
     summary:
       "AWS, Databricks, Docker, Flask APIs, and Cloudflare R2 content-addressed object storage.",
   },

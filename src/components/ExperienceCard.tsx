@@ -17,13 +17,15 @@ const ExperienceCard: React.FC = () => {
 
   const experiences: Experience[] = [
     {
-      title: "Chief Technology Officer",
-      company: "Brikli",
-      period: "Oct 2026 – Present",
+      title: "Co-Founder",
+      company: "Divitae eVentures",
+      period: "2020 – Present",
       isActive: true,
       achievements: [
-        "Leading technical architecture, engineering infrastructure, and core platform development",
-        "Having fun",
+        "Co-founded and scaled a systematic multi-strategy quantitative trading fund to $19M+ AUM, delivering 2.8+ Sharpe ratio and triple-digit cumulative returns across multiple market cycles",
+        "Architected low-latency execution, cross-exchange alpha generation, and automated tail-risk hedging pipelines across digital assets, equities, and derivatives",
+        "Built proprietary portfolio optimization and regime-detection models combining statistical arbitrage, cross-sectional momentum, and real-time volatility targeting",
+        "Committed 15% of annual fund profits directly to leukemia research",
       ],
     },
     {
@@ -100,7 +102,7 @@ const ExperienceCard: React.FC = () => {
   ];
 
   return (
-    <MacWindowCard title="experience.app" actionText="2022 — Present">
+    <MacWindowCard title="experience.app" actionText="2020 — Present">
       <div className="flex items-baseline justify-between gap-4 mb-6 pb-3 border-b border-[var(--color-border)]">
         <div>
           <span className="text-[10px] font-mono text-[var(--color-accent)] block uppercase tracking-wider mb-1">
