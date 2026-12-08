@@ -1,0 +1,7 @@
+{
+  "title": "Sudoku",
+  "description": "Advanced Sudoku solving methods — fish patterns, wings, chains, coloring, and elimination logic.",
+  "icon": "🔢",
+  "order": 1,
+  "tags": ["sudoku", "logic", "combinatorics", "puzzles"]
+}

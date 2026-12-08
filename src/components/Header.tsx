@@ -48,6 +48,9 @@ const Header = () => {
           <Link href="/blog" className="retro-btn text-xs">
             <span>📝</span> Writing
           </Link>
+          <Link href="/tutorials" className="retro-btn text-xs">
+            <span>📁</span> Tutorials
+          </Link>
           <Link href={{ pathname: '/', hash: 'projects' }} className="retro-btn text-xs">
             <span>🚀</span> Projects
           </Link>

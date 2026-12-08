@@ -66,6 +66,7 @@ const Footer = () => {
             Also find me on{' '}
             <a href="https://github.com/AaronQLF" target="_blank" rel="noopener noreferrer">GitHub</a> |{' '}
             <a href="https://www.goodreads.com/user/show/150192618-haroun-guessous" target="_blank" rel="noopener noreferrer">Goodreads</a> |{' '}
+            <Link href="/tutorials">Tutorials</Link> |{' '}
             <Link href="/blog/galaxy">3D Post Galaxy</Link>
           </p>
           <p className="text-[11px] text-[#666666] dark:text-[#008800] pt-2">

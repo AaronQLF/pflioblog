@@ -5,13 +5,16 @@ import EducationCard from '../components/EducationCard';
 import ProjectsCard from '../components/ProjectsCard';
 import BooksCard from '../components/BooksCard';
 import BlogCard from '../components/BlogCard';
+import TutorialsCard from '../components/TutorialsCard';
 import ActivityGraph from '../components/ActivityGraph';
 import MacWindowCard from '../components/MacWindowCard';
 import FadeIn from '../components/FadeIn';
 import { getAllPosts } from '../lib/blog';
+import { getAllTutorialFolders } from '../lib/tutorials';
 
 export default function Home() {
   const recentPosts = getAllPosts();
+  const tutorialFolders = getAllTutorialFolders();
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
   const profileSrc = `${basePath}/images/profile.png`;
 
@@ -141,6 +144,12 @@ export default function Home() {
         <FadeIn>
           <section id="blog" className="w-full">
             <BlogCard posts={recentPosts} />
+          </section>
+        </FadeIn>
+
+        <FadeIn>
+          <section id="tutorials" className="w-full">
+            <TutorialsCard folders={tutorialFolders} />
           </section>
         </FadeIn>
 
