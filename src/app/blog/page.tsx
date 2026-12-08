@@ -3,8 +3,8 @@ import Header from '@/components/Header';
 import BlogFiltersList from '@/components/BlogFiltersList';
 
 export const metadata = {
-    title: 'Blog | Haroun Guessous',
-    description: 'Thoughts on AI, software engineering, and research by Haroun Guessous.',
+    title: 'Blog | Aaron (Haroun) Guessous',
+    description: 'Thoughts on AI, software engineering, and research by Aaron (Haroun) Guessous.',
 };
 
 export default function BlogPage() {

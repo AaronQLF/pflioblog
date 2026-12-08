@@ -64,7 +64,7 @@ const NODES: RadialNode[] = [
   // ==================== CENTER HUB ====================
   {
     id: "core",
-    label: "HAROUN",
+    label: "Aaron (Haroun) Guessous",
     ring: "center",
     angleDeg: 0,
     radius: 0,
@@ -829,11 +829,11 @@ export default function SkillTreeCard() {
                     <span className="font-mono text-[8px] sm:text-[9px] text-[#ffff66] font-bold tracking-widest">
                       ★ CORE ★
                     </span>
-                    <span className="font-serif font-bold text-xs sm:text-sm tracking-wide">
-                      HAROUN
+                    <span className="font-serif font-bold text-xs sm:text-sm tracking-wide leading-tight">
+                      AARON
                     </span>
-                    <span className="font-mono text-[7px] sm:text-[8px] text-white/80">
-                      3 PILLARS
+                    <span className="font-mono text-[7px] sm:text-[8px] text-white/85">
+                      (HAROUN)
                     </span>
                   </button>
                 )}

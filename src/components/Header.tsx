@@ -12,7 +12,7 @@ const Header = () => {
       <div className="bg-gradient-to-r from-[#000080] to-[#1084d0] dark:from-[#003300] dark:to-[#006600] px-2 py-0.5 flex items-center justify-between text-white text-xs select-none">
         <div className="flex items-center gap-1.5 font-bold">
           <span className="text-sm">🌐</span>
-          <span>Netscape Navigator - [Haroun Guessous Personal Homepage]</span>
+          <span>Netscape Navigator - [Aaron (Haroun) Guessous Personal Homepage]</span>
         </div>
         <div className="flex items-center gap-1">
           <span className="win-btn">_</span>
@@ -85,7 +85,7 @@ const Header = () => {
       {/* 5. Scrolling Retro Marquee Ticker */}
       <div className="retro-marquee py-0.5 text-xs">
         <div className="retro-marquee-track">
-          ★★★ WELCOME TO HAROUN GUESSOUS&apos;S OFFICIAL WEB SITE ★★★ OPTIMIZED FOR NETSCAPE NAVIGATOR 3.0 &amp; 800x600 RESOLUTION ★★★ UNDER CONSTRUCTION ★★★ LAST UPDATED: NOVEMBER 2026 ★★★
+          ★★★ WELCOME TO AARON (HAROUN) GUESSOUS&apos;S OFFICIAL WEB SITE ★★★ OPTIMIZED FOR NETSCAPE NAVIGATOR 3.0 &amp; 800x600 RESOLUTION ★★★ UNDER CONSTRUCTION ★★★ LAST UPDATED: DECEMBER 2026 ★★★
         </div>
       </div>
     </header>

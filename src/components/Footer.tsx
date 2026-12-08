@@ -69,7 +69,7 @@ const Footer = () => {
             <Link href="/blog/galaxy">3D Post Galaxy</Link>
           </p>
           <p className="text-[11px] text-[#666666] dark:text-[#008800] pt-2">
-            &copy; 1996 - 2026 Haroun Guessous. All Rights Reserved. Hosted on Apache/1.3.12 (Unix).
+            &copy; 1996 - 2026 Aaron (Haroun) Guessous. All Rights Reserved. Hosted on Apache/1.3.12 (Unix).
           </p>
         </div>
       </div>

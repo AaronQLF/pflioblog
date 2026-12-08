@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 import LivelyCloudBackground from "../components/LivelyCloudBackground";
 
 export const metadata: Metadata = {
-  title: "Haroun Guessous | Portfolio",
+  title: "Aaron (Haroun) Guessous | Portfolio",
   description: "Masters in CS at UdeM/MILA · ML research, ex-quant",
   icons: {
     icon: [

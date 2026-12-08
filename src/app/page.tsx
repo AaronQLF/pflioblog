@@ -40,14 +40,14 @@ export default function Home() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={profileSrc}
-                    alt="Haroun Guessous"
+                    alt="Aaron (Haroun) Guessous"
                     className="w-full aspect-[4/5] object-cover object-center grayscale-30 contrast-110"
                     width={480}
                     height={600}
                     fetchPriority="high"
                   />
                   <figcaption className="text-center font-mono text-[11px] font-bold text-black dark:text-[#33ff33] pt-1">
-                    Fig. 1.0: Haroun Guessous
+                    Fig. 1.0: Aaron (Haroun) Guessous
                   </figcaption>
                 </div>
               </figure>
@@ -67,7 +67,7 @@ export default function Home() {
 
                 <div>
                   <h1 className="text-2xl sm:text-4xl font-serif font-bold leading-tight text-black dark:text-[#33ff33]">
-                    Hi, I&apos;m Haroun Guessous.
+                    Hi, I&apos;m Aaron (Haroun) Guessous.
                   </h1>
                   <p className="text-xs font-mono text-[#555555] dark:text-[#00aa00] mt-0.5">
                     [ML Researcher / Computer Scientist / Montreal, QC]

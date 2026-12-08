@@ -4,7 +4,7 @@ import FadeIn from "@/components/FadeIn";
 import PostGalaxy3DLoader from "@/components/PostGalaxy3DLoader";
 
 export const metadata = {
-    title: "Semantic map | Haroun Guessous",
+    title: "Semantic map | Aaron (Haroun) Guessous",
     description:
         "Three-dimensional map of blog posts from local sentence embeddings and PCA.",
 };
