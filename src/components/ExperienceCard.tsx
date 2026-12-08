@@ -19,7 +19,7 @@ const ExperienceCard: React.FC = () => {
     {
       title: "Co-Founder",
       company: "Divitae eVentures",
-      period: "2020 – Present",
+      period: "2015 – Present",
       isActive: true,
       achievements: [
         "Co-founded and scaled a systematic multi-strategy quantitative trading fund to $19M+ AUM, delivering 2.8+ Sharpe ratio and triple-digit cumulative returns across multiple market cycles",
@@ -102,7 +102,7 @@ const ExperienceCard: React.FC = () => {
   ];
 
   return (
-    <MacWindowCard title="experience.app" actionText="2020 — Present">
+    <MacWindowCard title="experience.app" actionText="2015 — Present">
       <div className="flex items-baseline justify-between gap-4 mb-6 pb-3 border-b border-[var(--color-border)]">
         <div>
           <span className="text-[10px] font-mono text-[var(--color-accent)] block uppercase tracking-wider mb-1">

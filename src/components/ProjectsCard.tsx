@@ -12,7 +12,7 @@ interface Project {
   technologies: string[];
   live?: string;
   github?: string;
-  image: string;
+  image?: string;
   meta?: string;
   featured?: boolean;
 }
@@ -87,8 +87,7 @@ const projects: Project[] = [
       "Docker",
     ],
     github: "https://github.com/AaronQLF",
-    image: "/images/projects/divitae.png",
-    meta: "2025 · Co-founded",
+    meta: "2015 · Co-founded",
   },
 ];
 
@@ -119,14 +118,16 @@ const repos: Repo[] = [
 const FeaturedProject: React.FC<{ project: Project }> = ({ project }) => (
   <div className="mb-10 p-6 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-hover)]">
     <div className="flex flex-col lg:flex-row gap-6 items-start">
-      <div className="w-full lg:w-1/2 aspect-video relative rounded-lg overflow-hidden border border-[var(--color-border)]">
-        <Image
-          src={withBasePath(project.image)}
-          alt={project.title}
-          fill
-          className="object-cover"
-        />
-      </div>
+      {project.image && (
+        <div className="w-full lg:w-1/2 aspect-video relative rounded-lg overflow-hidden border border-[var(--color-border)]">
+          <Image
+            src={withBasePath(project.image)}
+            alt={project.title}
+            fill
+            className="object-cover"
+          />
+        </div>
+      )}
 
       <div className="w-full lg:w-1/2 flex flex-col justify-between">
         <div>
