@@ -28,24 +28,6 @@
   --shadow-window: 2px 2px 0px rgba(0, 0, 0, 0.7);
 }
 
-html.dark {
-  /* Classic 1990s BBS / CRT Green Phosphor & Dark Matrix */
-  --color-bg: #001100;
-  --color-surface: #0a1f0a;
-  --color-surface-hover: #122d12;
-  --color-fg: #33ff33;
-  --color-muted: #00aa00;
-  --color-border: #005500;
-  --color-accent: #00aa00;
-  --color-accent-light: #66ff66;
-  --color-link: #00ffff;
-  --color-link-visited: #ffff00;
-  --color-link-active: #ff3333;
-  --color-win-bar: linear-gradient(90deg, #003300 0%, #006600 100%);
-  --color-code-bg: #000000;
-  --shadow-window: 2px 2px 0px rgba(0, 50, 0, 0.8);
-}
-
 @layer base {
   * {
     /* No modern rounded corners in 1995! */
@@ -384,6 +366,78 @@ html.dark {
     padding: 0 !important;
     border-radius: 0 !important;
     font-size: inherit !important;
+  }
+
+  /* ==========================================================================
+     MMORPG SKILL TREE — WIN95 / 1995 RPG & CRT PHOSPHOR STYLE
+     ========================================================================== */
+  .rpg-canvas-bg {
+    background-color: #f3efe2;
+    background-image:
+      linear-gradient(rgba(128, 128, 128, 0.16) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(128, 128, 128, 0.16) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  html.dark .rpg-canvas-bg {
+    background-color: #020c02;
+    background-image:
+      linear-gradient(rgba(0, 170, 0, 0.16) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 170, 0, 0.16) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  .rpg-mana-line {
+    stroke-dasharray: 6 6;
+    animation: rpgManaFlow 1.1s linear infinite;
+  }
+
+  .rpg-mana-line-fast {
+    stroke-dasharray: 5 5;
+    animation: rpgManaFlow 0.55s linear infinite;
+  }
+
+  .rpg-node-maxed {
+    animation: rpgRetroPulse 1.6s steps(2, end) infinite;
+  }
+
+  .rpg-orbit-spin {
+    transform-origin: 400px 400px;
+    animation: rpgOrbitSpin 70s linear infinite;
+  }
+
+  .rpg-orbit-spin-rev {
+    transform-origin: 400px 400px;
+    animation: rpgOrbitSpin 95s linear infinite reverse;
+  }
+}
+
+@keyframes rpgOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rpgManaFlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes rpgRetroPulse {
+  0%, 100% {
+    outline: 2px solid #b45309;
+    outline-offset: 1px;
+  }
+  50% {
+    outline: 2px solid #eab308;
+    outline-offset: 2px;
   }
 }
 

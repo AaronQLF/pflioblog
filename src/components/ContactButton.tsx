@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from 'react';
-import ThemeToggle from './ThemeToggle';
 
 const ContactButton = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -53,10 +52,6 @@ const ContactButton = () => {
 
   return (
     <div className="relative flex items-center" ref={dropdownRef}>
-      <div className="mr-2">
-        <ThemeToggle />
-      </div>
-      
       <div className="flex gap-2">
         {/* Contact Button */}
         <button

@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import ThemeToggle from './ThemeToggle';
 
 const Header = () => {
   const [address, setAddress] = useState('http://www.harounguessous.qc.ca/~haroun/index.html');
@@ -40,6 +39,9 @@ const Header = () => {
           <Link href="/" className="retro-btn text-xs">
             <span>🏠</span> <b>Home</b>
           </Link>
+          <Link href={{ pathname: '/', hash: 'skills' }} className="retro-btn text-xs">
+            <span>⚔️</span> Skill Tree
+          </Link>
           <Link href={{ pathname: '/', hash: 'experience' }} className="retro-btn text-xs">
             <span>💼</span> Experience
           </Link>
@@ -52,13 +54,9 @@ const Header = () => {
           <Link href={{ pathname: '/', hash: 'reading' }} className="retro-btn text-xs">
             <span>📖</span> Reading
           </Link>
-          <Link href="/blog/galaxy" className="retro-btn text-xs font-bold text-[#000080] dark:text-[#33ff33]">
+          <Link href="/blog/galaxy" className="retro-btn text-xs font-bold text-[#000080]">
             <span>🌌</span> 3D Galaxy
           </Link>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <ThemeToggle />
         </div>
       </div>
 

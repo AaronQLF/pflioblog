@@ -1,4 +1,5 @@
 import Header from '../components/Header';
+import SkillTreeCard from '../components/SkillTreeCard';
 import ExperienceCard from '../components/ExperienceCard';
 import EducationCard from '../components/EducationCard';
 import ProjectsCard from '../components/ProjectsCard';
@@ -112,6 +113,12 @@ export default function Home() {
       </FadeIn>
 
       <div className="container space-y-10 sm:space-y-12">
+        <FadeIn>
+          <section id="skills" className="w-full">
+            <SkillTreeCard />
+          </section>
+        </FadeIn>
+
         <FadeIn>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <section id="experience">
